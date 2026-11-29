@@ -1,45 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
-
-
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registar page</title>
+</head>
 <body>
+    <h2>registar page </h2>
+    <form>
+        <label for="name">Username</label>
+        <input placeholder="enter your name"  type="text" name="u-name" id="name"/>
 
-    <a href="./index.html">index</a>
-    <br/>
+        <label for="email">Useremail</label>
+        <input placeholder="enter your email" type="email" name="u-email" id="email"/>
 
-    <a href="./login.html" target="_blank">login</a>
-    <br/>
-
-    <a href="./menu.html" target="_blank">menu</a>
-    <br/>
-
-    <a href="./register.html" target="_blank">register</a>
-    <br/>
-
-    <a href="./wishlist.html" target="_blank">wishlist</a>
-    <br/>
-
-<br/>
-
-    <form method="get">
-
-        <label for="name">username</label>
-        <input type="text" name="u_name" id="name"required />
-
+        <h3>Gender</h3>
+        <input type="radio" name="Gender" value="male" id="male"><label for="male">male</label>
+        <input type="radio" name="Gender" value="female" id="female"><label for="female">female</label>
+        
+        <br/>
         <br/>
 
-        <label for="email">useremail</label>
-        <input type="email" name="u_email" id="email" required/>
+        <label>notes:</label>
+        <textarea row></textarea>
 
         <br/>
-
-        <textarea></textarea>
-
         <br/>
 
-        <input type="submit" value="send"/>
+        <label>what is your favorite color ? </label>
+        <select name="favorite color">
+            <option value="1">black</option>
+            <option value="2">purple</option>
+            <option value="3">red</option>
+            <option value="4">orange</option>
+        </select>
 
+        <br/> 
+
+        <input type="submit"/>
     </form>
-    
+
+    <a target="_blank" href="./index.html">home page</a>
+
+
 </body>
 </html>
